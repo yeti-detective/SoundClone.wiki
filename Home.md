@@ -49,9 +49,11 @@
   GET /
   GET (POST?) /login
   GET /stream
+  POST /:song_id/like
   GET /you/likes
-  GET /you/playlists
+  GET POST /you/playlists
   GET /you/albums
+  POST /stations
   GET /you/stations
   GET /you/following
   GET /you/history
