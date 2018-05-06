@@ -7,7 +7,7 @@
 * '/:username/sets' (index of user's playlists)
 * '/:username/albums'
 * '/:username/reposts'
-\ 
+ \
 # Backend Routes
 * GET '/' to: 'static_pages#root'
 \ 
