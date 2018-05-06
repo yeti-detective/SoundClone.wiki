@@ -20,3 +20,10 @@
                         * Username (of uploader)
     * Announcements (footer bar)
     * Player bar (comes up if a song is clicked on)
+
+
+***
+### App
+* ![App component](https://dl.dropbox.com/s/kjyn65zxkm1gli5/App.png?dl=0)
+### Sign In Button
+* ![Sign In Button](https://dl.dropbox.com/s/p23h3pvg8470on7/Sign%20In%20Button.png?dl=0)
