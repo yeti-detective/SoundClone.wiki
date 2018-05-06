@@ -36,4 +36,4 @@
 ### Song Component
 * ![Song Component](https://dl.dropbox.com/s/2qe4dyjyuc6edr1/SongComponent.png?dl=0)
 ### Album Component (renders mini-song coponents)
-* ![Album Component](https://dl.dropbox.com/s/2qe4dyjyuc6edr1/SongComponent.png?dl=0)
+* ![Album Component](https://dl.dropbox.com/s/py5t47u7qs0do0a/AlbumComponent.png?dl=0
