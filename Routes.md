@@ -7,16 +7,16 @@
 * '/:username/sets' (index of user's playlists)
 * '/:username/albums'
 * '/:username/reposts'
- \
+***
 # Backend Routes
 * GET '/' to: 'static_pages#root'
- \ 
+***
 * GET 'api/users/:id' to: 'users#show'
 * PATCH 'api/users/:id' to: 'users#update'
 * POST 'api/users' to: 'users#create'
-\ 
+***
 * GET 'api/songs/:id' to: 'songs#show'
 * POST 'api/songs' to: 'songs#create'
 * DELETE 'api/songs/:id' to: 'songs#destroy'
-\ 
+***
 * I think that's it?
