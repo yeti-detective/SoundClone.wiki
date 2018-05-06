@@ -33,3 +33,7 @@
 * ![Badge List Item](https://dl.dropbox.com/s/w2l48nsx2z4gufj/BadgeListItem.png?dl=0)
 ### Log in / Sign Up modal
 * ![Log in / sign up modal](https://dl.dropbox.com/s/t8pm3iso8vq6xau/Log%20in%20Sign%20Up%20Modal.png?dl=0)
+### Song Component
+* ![Song Component](https://dl.dropbox.com/s/2qe4dyjyuc6edr1/SongComponent.png?dl=0)
+### Album Component (renders mini-song coponents)
+* ![Album Component](https://dl.dropbox.com/s/2qe4dyjyuc6edr1/SongComponent.png?dl=0)
