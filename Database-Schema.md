@@ -7,4 +7,5 @@
 
 # Schema
 ## Users
-* username:
+id  |   username   |   icon_url   |   password_digest   |   session_token   |
+---
