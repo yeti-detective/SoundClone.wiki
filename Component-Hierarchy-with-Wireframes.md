@@ -27,3 +27,7 @@
 * ![App component](https://dl.dropbox.com/s/kjyn65zxkm1gli5/App.png?dl=0)
 ### Sign In Button
 * ![Sign In Button](https://dl.dropbox.com/s/p23h3pvg8470on7/Sign%20In%20Button.png?dl=0)
+### Cool Wireframes, Bro
+* ![SoundClone New Session page with wireframes drawn on](https://dl.dropbox.com/s/68zna8u8w42fim9/NewSession%20with%20WireFrames.png?dl=0)
+### Badge List Item
+* ![Badge List Item](https://dl.dropbox.com/s/w2l48nsx2z4gufj/BadgeListItem.png?dl=0)
