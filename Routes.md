@@ -10,7 +10,7 @@
  \
 # Backend Routes
 * GET '/' to: 'static_pages#root'
-\ 
+ \ 
 * GET 'api/users/:id' to: 'users#show'
 * PATCH 'api/users/:id' to: 'users#update'
 * POST 'api/users' to: 'users#create'
