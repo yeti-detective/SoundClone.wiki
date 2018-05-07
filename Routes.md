@@ -20,3 +20,16 @@
 * DELETE 'api/songs/:id' to: 'songs#destroy'
 ***
 * I think that's it?
+    * no wait
+***
+* GET 'api/images/icons/:user_id'
+* POST 'api/images/icons/:user_id'
+* DELETE 'api/images/icons/:user_id'
+
+* GET 'api/images/songs/:song_id'
+* POST 'api/images/songs/:song_id'
+* DELETE 'api/images/songs/:song_id'
+
+* GET 'api/images/playlists/:playlist_id'
+* POST 'api/images/playlists/:playlist_id'
+* DELETE 'api/images/playlists/:playlist_id'
