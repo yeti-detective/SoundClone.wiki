@@ -1,4 +1,5 @@
-```javascript {
+```javascript 
+{
   users: {
     1: {
       id: 1,
