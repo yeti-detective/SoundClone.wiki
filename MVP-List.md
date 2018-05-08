@@ -1,10 +1,10 @@
 | Feature               | Finish By Day (10 days total) |
 | --------------------- | ----------------------------: |
 | Auth                  | Day 1                         |
-| Stream down           | Day 2                         |
-| Comment/Follow        | Day 3                         |
-| Make Playlists/Albums | Day 4                         |
-| Sound file uploads    | Day 5                         |
+| Stream down           | Day 3                         |
+| Comment/Follow        | Day 6                         |
+| Make Playlists/Albums | Day 7                         |
+| Sound file uploads    | Day 8                         |
 *** 
 *remaining days are padding / can be used to add bonus features*
 * Auth (sign up, sign in, user identity can like, post, comment, make lists.)
