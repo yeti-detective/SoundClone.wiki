@@ -1,7 +1,6 @@
 # Component Hierarchy:
 ## New Session (log in) page
 * App
-    * Header (disabled on login page, but still visible in HTML
     * Content
         * FrontHero (has side-scrolling images & sign in / create account buttons)
             * Image carousel with SoundCloud Go+ ad, and 'Start uploading now' button, which triggers the Create Account modal
@@ -37,3 +36,37 @@
 * ![Song Component](https://dl.dropbox.com/s/2qe4dyjyuc6edr1/SongComponent.png?dl=0)
 ### Album Component (renders mini-song components)
 * ![Album Component](https://dl.dropbox.com/s/py5t47u7qs0do0a/AlbumComponent.png?dl=0)
+***
+## Song Show Page
+* App
+    * Header
+        * Header Left
+            * Logo
+            * Left Header Nav
+                * Home Link ('/')
+                * Collection Link ('/you/collection')
+        * Header Middle
+            * Search Bar
+        * Header Right
+            * Upsell Link
+            * Upload Link
+            * Current User navigation menu (drops down on click)
+            * Notifications
+            * Messages
+            * Further Nav menu (drops down on click)
+    * Content
+        * Listen Hero
+            * Hero Foreground
+                * Hero Artwork
+                * Player Area
+                    * Waveform
+                    * Comment Popover
+                        * Small Comment Components
+                        * Comment Popover Transition (appears when small comments are hovered)
+        * Listen Wrapper
+### Song Show Component
+* ![Song Show Component](https://dl.dropbox.com/s/3o7k1m20urqalwr/SongShow.png?dl=0)
+### Header Bar
+* ![Header Bar](https://dl.dropbox.com/s/3jwhrgkpat1le3g/HeaderBar.png?dl=0)
+### Small comment component *(on hover displays <a>username</a> and text preview)*
+* ![Small Comment Component](https://dl.dropbox.com/s/jpuc5ihz9tyh5c9/CommentComponentSmallHover.png?dl=0)
