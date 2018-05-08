@@ -20,6 +20,9 @@
 | --- | --- | --- | --- |
 *** 
 # Playlists
-| user_id | song_id | is_album? |
-| --- | --- | --- |
+| user_id | playlist_title |
+| --- | --- |
 *** 
+# PlaylistSongs *(join table)*
+| playlist_id | song_id |
+| --- | --- |
