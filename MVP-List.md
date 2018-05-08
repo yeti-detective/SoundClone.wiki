@@ -1,6 +1,6 @@
 | Feature               | Finish By Day (10 days total) |
 | --------------------- | ----------------------------: |
-| Auth                  | Day 1                         |
+| Auth                  | Day 2                         |
 | Stream down           | Day 3                         |
 | Comment/Follow        | Day 6                         |
 | Make Playlists/Albums | Day 7                         |
