@@ -1,5 +1,6 @@
 | Feature               | Finish By Day (10 days total) |
 | --------------------- | ----------------------------: |
+| Heroku                | Day 1                         |
 | Auth                  | Day 2                         |
 | Stream down           | Day 3                         |
 | Comment/Follow        | Day 6                         |
