@@ -73,3 +73,8 @@
 * ![Header Bar](https://dl.dropbox.com/s/3jwhrgkpat1le3g/HeaderBar.png?dl=0)
 ### Small comment component *(on hover displays <a>username</a> and text preview)*
 * ![Small Comment Component](https://dl.dropbox.com/s/jpuc5ihz9tyh5c9/CommentComponentSmallHover.png?dl=0)
+***
+### User UL from Header Bar:
+* ![user UL from header bar](https://dl.dropbox.com/s/c5kysdzsglaqh7h/UserNav.png?dl=0)
+### Further Links from Header Bar:
+* ![further links from header bar](https://dl.dropbox.com/s/p1t8q3zqega3bx5/FurtherLinks.png?dl=0)
