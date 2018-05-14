@@ -4,8 +4,8 @@
 | Auth                  | Day 2                         |
 | Stream down           | Day 3                         |
 | Sound file uploads    | Day 6                         |
-| Make Playlists/Albums | Day 7                         |
-| Comment/Follow        | Day 8                         |
+| Comment/Follow        | Day 7                         |
+| Make Playlists/Albums | Day 8                         |
 *** 
 *remaining days are padding / can be used to add bonus features*
 * Auth (sign up, sign in, user identity can like, post, comment, make lists.)
