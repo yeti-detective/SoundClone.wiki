@@ -1,11 +1,11 @@
-| Feature               | Finish By Day (10 days total) |
-| --------------------- | ----------------------------: |
-| Heroku                | Day 1                         |
-| Auth                  | Day 2                         |
-| Stream down           | Day 3                         |
-| Sound file uploads    | Day 6                         |
-| Comment/Follow        | Day 7                         |
-| Make Playlists/Albums | Day 8                         |
+| Feature                  | Finish By Day (10 days total) |
+| ------------------------ | ----------------------------: |
+| Heroku                   | Day 1                         |
+| Auth                     | Day 2                         |
+| Listen to uploaded audio | Day 3                         |
+| Sound file uploads       | Day 6                         |
+| Comment/Follow           | Day 7                         |
+| Make Playlists/Albums    | Day 8                         |
 *** 
 *remaining days are padding / can be used to add bonus features*
 * Auth (sign up, sign in, user identity can like, post, comment, make lists.)
