@@ -3,9 +3,9 @@
 | Heroku                | Day 1                         |
 | Auth                  | Day 2                         |
 | Stream down           | Day 3                         |
-| Comment/Follow        | Day 6                         |
+| Sound file uploads    | Day 6                         |
 | Make Playlists/Albums | Day 7                         |
-| Sound file uploads    | Day 8                         |
+| Comment/Follow        | Day 8                         |
 *** 
 *remaining days are padding / can be used to add bonus features*
 * Auth (sign up, sign in, user identity can like, post, comment, make lists.)
