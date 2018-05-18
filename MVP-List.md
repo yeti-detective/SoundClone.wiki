@@ -5,8 +5,8 @@
 | Listen to uploaded audio | Day 3                         |
 | Sound file uploads       | Day 6                         |
 | Play Queue               | Day 7                         |
-| Make Playlists/Albums    | Day 8                         |
-| Comment                  | Day 9                         |
+| Comment                  | Day 8                         |
+| Make Playlists/Albums    | Day 9                         |
 | Follow                   | Day 10                        |
 
 *** 
